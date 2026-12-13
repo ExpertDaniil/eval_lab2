@@ -1,0 +1,10 @@
+{
+  "population_size": 50,
+  "generations": 120,
+  "tournament_size": 3,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.35,
+  "cut_probability": 0.25,
+  "first_seed": 0,
+  "runs": 20
+}
